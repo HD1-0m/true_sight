@@ -1,0 +1,7 @@
+{
+  "name": "TruSight AI Forensics",
+  "description": "An advanced image forensics prototype that detects AI-generated content, deepfakes, and digital manipulations using an ensemble of forensic techniques.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
